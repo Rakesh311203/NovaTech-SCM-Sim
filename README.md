@@ -1,4 +1,4 @@
-NovaTech SCM Simulation: Multi-Stage Crisis Navigator
+<h1> NovaTech SCM Simulation: Multi-Stage Crisis Navigator </h1>
 📊 Replicating Enterprise ERP/SCM Ecosystems with Generative AI This project is a high-fidelity supply chain stress-test environment designed to simulate cascading disruptions across a global enterprise. It replicates the data flow of professional systems like SAP SCM and Oracle NetSuite, using Gemini 3.1 Flash Lite to act as a Virtual Chief Supply Chain Officer (CSCO) providing real-time executive briefings for every departmental decision.
 
 🚀 Features
@@ -35,9 +35,9 @@ To run the NovaTech SCM Simulation locally:
 
 <img width="1408" height="768" alt="Gemini_Generated_Image_xgyw5xgyw5xgyw5x" src="https://github.com/user-attachments/assets/0f93386c-2033-4012-9621-74b5d6af72e4" />
 
-""
+
 * The Outer Circle: Represents the human Subject Matter Experts (SMEs) managing real-world operations.
 * The Inner Circle: Symbolizes the NovaTech simulation—a safe "sandbox" where crisis impacts are modeled.
 * The Center: Represents the synergy between the CSCO and Gemini 3.1, providing the narrative "glue" that connects the data from all 9 systems into a single cohesive strategy.
-""
+
 
