@@ -1,0 +1,35 @@
+SCENARIOS = {
+    "demand_spike": {
+        "label":       "Demand Spike",
+        "icon":        "DEMAND",
+        "description": "GovTech Singapore places an emergency order for 5,000 NT-PRO-15 units",
+        "order_qty":   5000,
+        "customer":    "CUST-01",
+        "product":     "NT-PRO-15",
+        "urgency_days": 30,
+        "overrides":   {},  # no master data changes
+        "crisis_text": "An unexpected government tender has been awarded with a 30-day delivery window.",
+    },
+    "supplier_failure": {
+        "label":       "Supplier Failure",
+        "icon":        "SUPPLIER",
+        "description": "TaiwanChip Co halts shipments due to a geopolitical export restriction",
+        "order_qty":   2000,
+        "customer":    "CUST-03",
+        "product":     "NT-PRO-15",
+        "urgency_days": 45,
+        "overrides":   {"SUP-01": {"otd_pct": 0, "lead_days": 999, "status": "HALTED"}},
+        "crisis_text": "Primary CPU supplier TaiwanChip Co has suspended all exports.",
+    },
+    "logistics_disruption": {
+        "label":       "Logistics Disruption",
+        "icon":        "LOGISTICS",
+        "description": "Red Sea shipping route closure forces all sea freight to reroute",
+        "order_qty":   3000,
+        "customer":    "CUST-02",
+        "product":     "NT-PRO-15",
+        "urgency_days": 60,
+        "overrides":   {"sea": {"transit_days": 38, "cost_per_kg": 1.4}},
+        "crisis_text": "Red Sea route closure has doubled sea freight transit times.",
+    },
+}
