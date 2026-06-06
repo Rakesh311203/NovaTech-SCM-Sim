@@ -40,4 +40,8 @@ To run the NovaTech SCM Simulation locally:
 * The Inner Circle: Symbolizes the NovaTech simulation—a safe "sandbox" where crisis impacts are modeled.
 * The Center: Represents the synergy between the CSCO and Gemini 3.1, providing the narrative "glue" that connects the data from all 9 systems into a single cohesive strategy.
 
+SIPOC Diagram
+<img width="1380" height="752" alt="Gemini_Generated_Image_qrzd7lqrzd7lqrzd" src="https://github.com/user-attachments/assets/2856e885-00b6-4682-9f2d-b59b182148f6" />
+
+
 
